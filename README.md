@@ -1,6 +1,6 @@
 # KEEP IT MANIC — PLLI Seat Tracker
 
-비공식 팬메이드 콘서트 좌석 트래커 V1.5.1. 서버·DB 없이 실행하는 단일 HTML 파일입니다.
+비공식 팬메이드 콘서트 좌석 트래커 V1.5.2. 서버·DB 없이 실행하는 단일 HTML 파일입니다.
 
 ## 사용 방법
 
@@ -11,7 +11,7 @@
 
 ## 파일 구성
 
-- [index.html](index.html): 최신 실행 파일 (V1.5.1)
+- [index.html](index.html): 최신 실행 파일 (V1.5.2)
 - [기획 및 구현 명세](docs/PLANNING.md): 요구사항, 디자인 토큰, 저장/병합 규칙, QA 인수 기준, 다른 공연 확장 방법
 
 ## 모바일 이용
@@ -21,6 +21,14 @@
 - 티켓 미리보기의 확대/전체 보기 버튼으로 세부 좌석을 확인할 수 있습니다. PNG 저장 방식은 기존과 동일합니다.
 
 - 팝업이 열려 있는 동안 배경 스크롤을 고정하고, 닫으면 기존 위치를 복원합니다.
+
+## Vercel Web Analytics
+
+- 운영 주소 https://plave-seat-tracker.vercel.app/ 에서만 페이지 방문 분석 스크립트를 로드합니다.
+- GitHub Pages, 로컬 및 공유 HTML, 다른 도메인에서는 실행하지 않습니다.
+- 페이지 조회 이벤트만 허용하며 URL은 운영 주소로 정규화합니다. 닉네임, 좌석, 열·번호, 메모, 등록·수정 이벤트는 전송하지 않습니다.
+- Vercel Analytics 활성화 및 최신 main 배포가 필요합니다. 기본 스크립트 경로는 /_vercel/insights/script.js 입니다. 프로젝트가 별도 경로를 요구할 경우 설정에 맞게 조정합니다.
+- 실제 Network 요청 및 Analytics 대시보드 집계 여부는 배포 후 확인이 필요합니다. [공식 개인정보 안내](https://vercel.com/docs/analytics/privacy-policy)
 
 ## 주의
 
